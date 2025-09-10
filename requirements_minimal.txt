@@ -1,0 +1,22 @@
+# Core Streamlit Stack
+streamlit>=1.28.0
+numpy>=1.24.0
+pandas>=2.0.0
+plotly>=5.15.0
+
+# AI/ML Stack (basic)
+Pillow>=10.0.0
+
+# Utility Stack
+requests>=2.31.0
+
+# Visualization and mapping
+streamlit-folium>=0.13.0
+folium>=0.14.0
+
+# Scientific computing
+scipy>=1.11.0
+matplotlib>=3.7.0
+
+# For graph/network operations
+networkx>=3.1.0
