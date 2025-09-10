@@ -13,7 +13,7 @@ Project Q-SHELTER is a visionary hackathon prototype designed to revolutionize d
 
 Our solution leverages a **simulated data fabric**, a **mock AI damage assessment model**, and a **quantum-inspired optimization algorithm** to demonstrate how we can make disaster response faster, more efficient, and secure.
 
-**Watch our Hackathon Pitch Video:** [Link to your video here]
+**🔗 Live Demo: [Explore the Q-SHELTER Prototype](https://q-shelter-jtbenw45x53ekegfc7xswu.streamlit.app/)**
 
 ## 🚀 Inspiration
 
@@ -45,15 +45,15 @@ The prototype is built on three core pillars, integrated into a single Streamlit
 
 ### Main Dashboard
 The main interface provides a unified operational view of the disaster zone, including the map, aid requests, and optimization controls.
-![Main Dashboard](<img width="2239" height="1112" alt="image" src="https://github.com/user-attachments/assets/98b126d8-b8b8-45c8-a64f-6caa9dcad24c" />) 
+![Main Dashboard](https://github.com/user-attachments/assets/98b126d8-b8b8-45c8-a64f-6caa9dcad24c) 
 
 ### AI Damage Assessment
 This panel shows how our mock AI model analyzes satellite imagery to assess damage levels and prioritize response zones.
-![AI Analysis](<img width="811" height="1109" alt="image" src="https://github.com/user-attachments/assets/67255d37-7300-4606-8bb8-9f718011c8c1" />)
+![AI Analysis](https://github.com/user-attachments/assets/67255d37-7300-4606-8bb8-9f718011c8c1)
 
 ### Quantum Optimization Results
 After clicking "Calculate Optimal Routes," the QAOA algorithm computes and displays the most efficient path for delivering aid.
-![Quantum Results](<img width="1484" height="966" alt="image" src="https://github.com/user-attachments/assets/dc7a3f79-409b-4210-b833-2d3b586c7320" />)
+![Quantum Results](https://github.com/user-attachments/assets/dc7a3f79-409b-4210-b833-2d3b586c7320)
 
 ## 🛠️ Tech Stack
 
